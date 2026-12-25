@@ -419,6 +419,33 @@ a {
   gap: 1.15rem;
 }
 
+.timeline {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.exp-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.exp-role {
+  margin: 0;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.15rem;
+}
+
 .contact-card {
   display: grid;
   grid-template-columns: 1fr 1.2fr;
@@ -488,6 +515,7 @@ a {
 @media (max-width: 860px) {
   .hero-grid,
   .skills-grid,
+  .projects-grid,
   .two-col,
   .contact-card {
     grid-template-columns: 1fr;
